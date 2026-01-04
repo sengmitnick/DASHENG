@@ -1,0 +1,17 @@
+# Git相关
+.git
+.gitignore
+
+# Docker相关
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# 文档
+CLAUDE.md
+提示词.md
+clacky 问题总结
+
+# 其他
+.DS_Store
+*.md

@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: dasheng-ai-web
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    labels:
+      - "com.dasheng.description=大胜AI编程静态网站"
